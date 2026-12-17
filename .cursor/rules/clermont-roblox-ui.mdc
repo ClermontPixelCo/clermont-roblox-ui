@@ -1,0 +1,8 @@
+---
+description: Build polished Roblox simulator/tycoon UI in the Clermont Pixel Co. glossy style (9-slice, mobile scaling, tweens, style guide).
+alwaysApply: false
+---
+
+Follow @SKILL.md for any Roblox UI task.
+Use SliceCenter values from @assets/manifest.json.
+The Luau examples are experimental, pending live Roblox Studio testing.
