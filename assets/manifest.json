@@ -1,0 +1,3343 @@
+{
+ "schema": "clermont-roblox-ui/asset-manifest/1",
+ "generated": "2026-12-15",
+ "owner": "Clermont Pixel Co.",
+ "bundled": false,
+ "bundling_note": "This repo ships metadata only. The free LITE files are under the Clermont Pixel Co. LITE license, which does not allow redistributing the files as part of another asset or code bundle, so download them from the free pages below and keep them in your own project (e.g. clermont-assets/, git-ignored).",
+ "paths_relative_to": "the root folder inside each downloaded LITE zip (e.g. Roblox-Simulator-UI-Kit-LITE/)",
+ "slice_center_format": "[x0, y0, x1, y1] for Rect.new(x0, y0, x1, y1). 2x values are for the @2x file and need SliceScale = 0.5.",
+ "packs": [
+  {
+   "id": "simulator-ui-kit-lite",
+   "name": "Simulator UI Kit LITE",
+   "kind": "ui+icons",
+   "free_page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-simulator-ui-kit-free/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill",
+   "direct_zip": "https://clermont-sheets.pages.dev/downloads/Clermont-Pixel-Co-Simulator-UI-Kit-LITE-v3.1.zip",
+   "license": "Clermont Pixel Co. LITE license (LICENSE.txt in the download): use in your own games, including commercial ones; do not redistribute the files.",
+   "full_kit": {
+    "name": "Simulator UI Kit",
+    "contents": "168 UI pieces, 70 icons, 6 screens (Shop, Inventory, Settings, Rebirth, Codes, Daily Reward), native .rbxm starter (v3.2, live-tested in Roblox Studio across 5 themes)",
+    "page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-simulator-ui-kit/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill"
+   },
+   "ui_count": 28,
+   "icon_count": 10,
+   "ui": [
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_green_normal.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_green_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_green_normal.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice.",
+     "states": {
+      "hover": "UI/PNG@1x/buttons/button_wide_green_hover.png",
+      "pressed": "UI/PNG@1x/buttons/button_wide_green_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_green_hover.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_green_hover@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_green_hover.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_green_pressed.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_green_pressed@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_green_pressed.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_blue_normal.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_blue_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_blue_normal.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice.",
+     "states": {
+      "hover": "UI/PNG@1x/buttons/button_wide_blue_hover.png",
+      "pressed": "UI/PNG@1x/buttons/button_wide_blue_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_blue_hover.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_blue_hover@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_blue_hover.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_blue_pressed.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_blue_pressed@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_blue_pressed.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_square_green_normal.png",
+     "category": "buttons",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_square_green_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_square_green_normal.svg",
+     "slice_margins_1x": {
+      "left": 42,
+      "top": 60,
+      "right": 42,
+      "bottom": 56
+     },
+     "slice_center_1x": [
+      42,
+      60,
+      86,
+      72
+     ],
+     "slice_center_2x": [
+      84,
+      120,
+      172,
+      144
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(42, 60, 86, 72)",
+      "SliceCenter_2x": "Rect.new(84, 120, 172, 144) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice."
+    },
+    {
+     "file": "UI/PNG@1x/close-back/close_square_normal.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/close_square_normal@2x.png",
+     "svg": "UI/SVG/close-back/close_square_normal.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Close (X) or back button in a window corner. Keep square: ScaleType Fit + UIAspectRatioConstraint 1.",
+     "states": {
+      "hover": "UI/PNG@1x/close-back/close_square_hover.png",
+      "pressed": "UI/PNG@1x/close-back/close_square_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/close-back/close_square_hover.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/close_square_hover@2x.png",
+     "svg": "UI/SVG/close-back/close_square_hover.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/close-back/close_square_pressed.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/close_square_pressed@2x.png",
+     "svg": "UI/SVG/close-back/close_square_pressed.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/close-back/back_square_normal.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/back_square_normal@2x.png",
+     "svg": "UI/SVG/close-back/back_square_normal.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Close (X) or back button in a window corner. Keep square: ScaleType Fit + UIAspectRatioConstraint 1."
+    },
+    {
+     "file": "UI/PNG@1x/panels/panel_blue.png",
+     "category": "panels",
+     "width": 512,
+     "height": 512,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/panel_blue@2x.png",
+     "svg": "UI/SVG/panels/panel_blue.svg",
+     "slice_margins_1x": {
+      "left": 72,
+      "top": 72,
+      "right": 72,
+      "bottom": 80
+     },
+     "slice_center_1x": [
+      72,
+      72,
+      440,
+      432
+     ],
+     "slice_center_2x": [
+      144,
+      144,
+      880,
+      864
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(72, 72, 440, 432)",
+      "SliceCenter_2x": "Rect.new(144, 144, 880, 864) with SliceScale = 0.5"
+     },
+     "suggested_use": "Window background panel (9-slice). Put content inside the inner body, about 34-44 px in from each edge at 1x."
+    },
+    {
+     "file": "UI/PNG@1x/panels/header_blue.png",
+     "category": "panels",
+     "width": 400,
+     "height": 112,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/header_blue@2x.png",
+     "svg": "UI/SVG/panels/header_blue.svg",
+     "slice_margins_1x": {
+      "left": 50,
+      "top": 42,
+      "right": 50,
+      "bottom": 62
+     },
+     "slice_center_1x": [
+      50,
+      42,
+      350,
+      50
+     ],
+     "slice_center_2x": [
+      100,
+      84,
+      700,
+      100
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(50, 42, 350, 50)",
+      "SliceCenter_2x": "Rect.new(100, 84, 700, 100) with SliceScale = 0.5"
+     },
+     "suggested_use": "Blank header bar for your own title TextLabel (9-slice)."
+    },
+    {
+     "file": "UI/PNG@1x/panels/header_title_shop.png",
+     "category": "panels",
+     "width": 460,
+     "height": 112,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/panels/header_title_shop@2x.png",
+     "svg": "UI/SVG/panels/header_title_shop.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Title banner with baked-in title text, centred on the top edge of a window. Keep aspect ratio."
+    },
+    {
+     "file": "UI/PNG@1x/panels/slot_normal.png",
+     "category": "panels",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/slot_normal@2x.png",
+     "svg": "UI/SVG/panels/slot_normal.svg",
+     "slice_margins_1x": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+     },
+     "slice_center_1x": [
+      34,
+      34,
+      94,
+      94
+     ],
+     "slice_center_2x": [
+      68,
+      68,
+      188,
+      188
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(34, 34, 94, 94)",
+      "SliceCenter_2x": "Rect.new(68, 68, 188, 188) with SliceScale = 0.5"
+     },
+     "suggested_use": "Inventory / item grid slot (9-slice). Swap normal -> selected when picked."
+    },
+    {
+     "file": "UI/PNG@1x/panels/slot_selected.png",
+     "category": "panels",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/slot_selected@2x.png",
+     "svg": "UI/SVG/panels/slot_selected.svg",
+     "slice_margins_1x": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+     },
+     "slice_center_1x": [
+      34,
+      34,
+      94,
+      94
+     ],
+     "slice_center_2x": [
+      68,
+      68,
+      188,
+      188
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(34, 34, 94, 94)",
+      "SliceCenter_2x": "Rect.new(68, 68, 188, 188) with SliceScale = 0.5"
+     },
+     "suggested_use": "Inventory / item grid slot (9-slice). Swap normal -> selected when picked."
+    },
+    {
+     "file": "UI/PNG@1x/stat-bars/statbar_blank.png",
+     "category": "stat-bars",
+     "width": 320,
+     "height": 96,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/stat-bars/statbar_blank@2x.png",
+     "svg": "UI/SVG/stat-bars/statbar_blank.svg",
+     "slice_margins_1x": {
+      "left": 42,
+      "top": 43,
+      "right": 42,
+      "bottom": 49
+     },
+     "slice_center_1x": [
+      42,
+      43,
+      278,
+      47
+     ],
+     "slice_center_2x": [
+      84,
+      86,
+      556,
+      94
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(42, 43, 278, 47)",
+      "SliceCenter_2x": "Rect.new(84, 86, 556, 94) with SliceScale = 0.5"
+     },
+     "suggested_use": "Currency / stat counter pill in the HUD (icon on the left, number, optional + button on the right)."
+    },
+    {
+     "file": "UI/PNG@1x/stat-bars/statbar_coins.png",
+     "category": "stat-bars",
+     "width": 448,
+     "height": 112,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/stat-bars/statbar_coins@2x.png",
+     "svg": "UI/SVG/stat-bars/statbar_coins.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Currency / stat counter pill in the HUD (icon on the left, number, optional + button on the right)."
+    },
+    {
+     "file": "UI/PNG@1x/toggles/toggle_on.png",
+     "category": "toggles",
+     "width": 176,
+     "height": 96,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/toggles/toggle_on@2x.png",
+     "svg": "UI/SVG/toggles/toggle_on.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Settings on/off switch. Keep aspect ratio 176:96."
+    },
+    {
+     "file": "UI/PNG@1x/toggles/toggle_off.png",
+     "category": "toggles",
+     "width": 176,
+     "height": 96,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/toggles/toggle_off@2x.png",
+     "svg": "UI/SVG/toggles/toggle_off.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Settings on/off switch. Keep aspect ratio 176:96."
+    },
+    {
+     "file": "UI/PNG@1x/progress/progress_track.png",
+     "category": "progress",
+     "width": 400,
+     "height": 64,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/progress/progress_track@2x.png",
+     "svg": "UI/SVG/progress/progress_track.svg",
+     "slice_margins_1x": {
+      "left": 32,
+      "top": 29,
+      "right": 32,
+      "bottom": 29
+     },
+     "slice_center_1x": [
+      32,
+      29,
+      368,
+      35
+     ],
+     "slice_center_2x": [
+      64,
+      58,
+      736,
+      70
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(32, 29, 368, 35)",
+      "SliceCenter_2x": "Rect.new(64, 58, 736, 70) with SliceScale = 0.5"
+     },
+     "suggested_use": "Progress / XP / rebirth bar: fill ImageLabel inside the track, tween fill Size X scale 0..1."
+    },
+    {
+     "file": "UI/PNG@1x/progress/progress_fill_green.png",
+     "category": "progress",
+     "width": 400,
+     "height": 64,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/progress/progress_fill_green@2x.png",
+     "svg": "UI/SVG/progress/progress_fill_green.svg",
+     "slice_margins_1x": {
+      "left": 32,
+      "top": 29,
+      "right": 32,
+      "bottom": 29
+     },
+     "slice_center_1x": [
+      32,
+      29,
+      368,
+      35
+     ],
+     "slice_center_2x": [
+      64,
+      58,
+      736,
+      70
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(32, 29, 368, 35)",
+      "SliceCenter_2x": "Rect.new(64, 58, 736, 70) with SliceScale = 0.5"
+     },
+     "suggested_use": "Progress / XP / rebirth bar: fill ImageLabel inside the track, tween fill Size X scale 0..1."
+    },
+    {
+     "file": "UI/PNG@1x/toasts/toast_success.png",
+     "category": "toasts",
+     "width": 480,
+     "height": 112,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/toasts/toast_success@2x.png",
+     "svg": "UI/SVG/toasts/toast_success.svg",
+     "slice_margins_1x": {
+      "left": 124,
+      "top": 40,
+      "right": 40,
+      "bottom": 48
+     },
+     "slice_center_1x": [
+      124,
+      40,
+      440,
+      64
+     ],
+     "slice_center_2x": [
+      248,
+      80,
+      880,
+      128
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(124, 40, 440, 64)",
+      "SliceCenter_2x": "Rect.new(248, 80, 880, 128) with SliceScale = 0.5"
+     },
+     "suggested_use": "Notification toast near the top of the screen. Note: stretch WIDTH only: the icon sits in the left margin, keep the height at the image height"
+    },
+    {
+     "file": "UI/PNG@1x/rarity/rarity_common.png",
+     "category": "rarity",
+     "width": 240,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/rarity/rarity_common@2x.png",
+     "svg": "UI/SVG/rarity/rarity_common.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Rarity tag (Common / Rare / Legendary) or rarity-coloured slot."
+    },
+    {
+     "file": "UI/PNG@1x/rarity/rarity_rare.png",
+     "category": "rarity",
+     "width": 240,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/rarity/rarity_rare@2x.png",
+     "svg": "UI/SVG/rarity/rarity_rare.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Rarity tag (Common / Rare / Legendary) or rarity-coloured slot."
+    },
+    {
+     "file": "UI/PNG@1x/rarity/rarity_legendary.png",
+     "category": "rarity",
+     "width": 240,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/rarity/rarity_legendary@2x.png",
+     "svg": "UI/SVG/rarity/rarity_legendary.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Rarity tag (Common / Rare / Legendary) or rarity-coloured slot."
+    },
+    {
+     "file": "UI/PNG@1x/cards/pet_card_rare.png",
+     "category": "cards",
+     "width": 224,
+     "height": 288,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/cards/pet_card_rare@2x.png",
+     "svg": "UI/SVG/cards/pet_card_rare.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Pet / item showcase card. Keep aspect ratio (Fit)."
+    },
+    {
+     "file": "UI/PNG@1x/hud-buttons/hud_shop.png",
+     "category": "hud-buttons",
+     "width": 160,
+     "height": 176,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/hud-buttons/hud_shop@2x.png",
+     "svg": "UI/SVG/hud-buttons/hud_shop.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "HUD side menu button (icon + label baked in). Keep aspect ratio."
+    }
+   ],
+   "icons": [
+    {
+     "file": "Icons/PNG-256/coin.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/coin.png",
+     "file_128": "Icons/PNG-128/coin.png",
+     "svg": "Icons/SVG/coin.svg",
+     "suggested_use": "Coins currency icon next to the coin counter or price."
+    },
+    {
+     "file": "Icons/PNG-256/egg_common.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/egg_common.png",
+     "file_128": "Icons/PNG-128/egg_common.png",
+     "svg": "Icons/SVG/egg_common.svg",
+     "suggested_use": "Common egg in the egg shop / hatch screen."
+    },
+    {
+     "file": "Icons/PNG-256/egg_rare.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/egg_rare.png",
+     "file_128": "Icons/PNG-128/egg_rare.png",
+     "svg": "Icons/SVG/egg_rare.svg",
+     "suggested_use": "Rare egg in the egg shop / hatch screen."
+    },
+    {
+     "file": "Icons/PNG-256/gem.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/gem.png",
+     "file_128": "Icons/PNG-128/gem.png",
+     "svg": "Icons/SVG/gem.svg",
+     "suggested_use": "Gems (premium currency) icon next to the gem counter or price."
+    },
+    {
+     "file": "Icons/PNG-256/gift.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/gift.png",
+     "file_128": "Icons/PNG-128/gift.png",
+     "svg": "Icons/SVG/gift.svg",
+     "suggested_use": "Gifts / rewards menu icon."
+    },
+    {
+     "file": "Icons/PNG-256/lock.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/lock.png",
+     "file_128": "Icons/PNG-128/lock.png",
+     "svg": "Icons/SVG/lock.svg",
+     "suggested_use": "Locked item, area or reward."
+    },
+    {
+     "file": "Icons/PNG-256/rebirth.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/rebirth.png",
+     "file_128": "Icons/PNG-128/rebirth.png",
+     "svg": "Icons/SVG/rebirth.svg",
+     "suggested_use": "Rebirth menu icon or rebirth counter."
+    },
+    {
+     "file": "Icons/PNG-256/speed.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/speed.png",
+     "file_128": "Icons/PNG-128/speed.png",
+     "svg": "Icons/SVG/speed.svg",
+     "suggested_use": "Speed stat icon."
+    },
+    {
+     "file": "Icons/PNG-256/strength.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/strength.png",
+     "file_128": "Icons/PNG-128/strength.png",
+     "svg": "Icons/SVG/strength.svg",
+     "suggested_use": "Strength / power stat icon."
+    },
+    {
+     "file": "Icons/PNG-256/trophy.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/trophy.png",
+     "file_128": "Icons/PNG-128/trophy.png",
+     "svg": "Icons/SVG/trophy.svg",
+     "suggested_use": "Leaderboard / wins icon."
+    }
+   ]
+  },
+  {
+   "id": "shop-gamepass-ui-kit-lite",
+   "name": "Shop & Game Pass UI Kit LITE",
+   "kind": "ui+icons",
+   "free_page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-shop-gamepass-ui-kit-free/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill",
+   "license": "Clermont Pixel Co. LITE license (LICENSE.txt in the download): use in your own games, including commercial ones; do not redistribute the files.",
+   "full_kit": {
+    "name": "Shop & Game Pass UI Kit",
+    "contents": "127 shop UI pieces, 45 pass/product icons, 64 UI icons, 4 shop screens + HUD",
+    "page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-shop-gamepass-ui-kit/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill"
+   },
+   "ui_count": 17,
+   "icon_count": 14,
+   "ui": [
+    {
+     "file": "UI/PNG@1x/buttons/button_buy_green_normal.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_buy_green_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_buy_green_normal.svg",
+     "slice_margins_1x": {
+      "left": 96,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      96,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      192,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(96, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(192, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "Buy button with a currency socket on the left. Stretch WIDTH only (keep the image height). Note: stretch WIDTH only (keep the image height); the left margin holds the currency socket",
+     "states": {
+      "hover": "UI/PNG@1x/buttons/button_buy_green_hover.png",
+      "pressed": "UI/PNG@1x/buttons/button_buy_green_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_buy_green_hover.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_buy_green_hover@2x.png",
+     "svg": "UI/SVG/buttons/button_buy_green_hover.svg",
+     "slice_margins_1x": {
+      "left": 96,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      96,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      192,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(96, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(192, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps. Note: stretch WIDTH only (keep the image height); the left margin holds the currency socket"
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_buy_green_pressed.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_buy_green_pressed@2x.png",
+     "svg": "UI/SVG/buttons/button_buy_green_pressed.svg",
+     "slice_margins_1x": {
+      "left": 96,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      96,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      192,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(96, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(192, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps. Note: stretch WIDTH only (keep the image height); the left margin holds the currency socket"
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_owned.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/buttons/button_owned@2x.png",
+     "svg": "UI/SVG/buttons/button_owned.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "'Owned' state that replaces the buy button once the player owns the pass. Keep aspect ratio."
+    },
+    {
+     "file": "UI/PNG@1x/close-back/close_square_normal.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/close_square_normal@2x.png",
+     "svg": "UI/SVG/close-back/close_square_normal.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Close (X) or back button in a window corner. Keep square: ScaleType Fit + UIAspectRatioConstraint 1."
+    },
+    {
+     "file": "UI/PNG@1x/tabs/tab_passes_active.png",
+     "category": "tabs",
+     "width": 240,
+     "height": 104,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/tabs/tab_passes_active@2x.png",
+     "svg": "UI/SVG/tabs/tab_passes_active.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Shop category tab (active / inactive)."
+    },
+    {
+     "file": "UI/PNG@1x/tabs/tab_passes_inactive.png",
+     "category": "tabs",
+     "width": 240,
+     "height": 104,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/tabs/tab_passes_inactive@2x.png",
+     "svg": "UI/SVG/tabs/tab_passes_inactive.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Shop category tab (active / inactive)."
+    },
+    {
+     "file": "UI/PNG@1x/panels/panel_purple.png",
+     "category": "panels",
+     "width": 512,
+     "height": 512,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/panel_purple@2x.png",
+     "svg": "UI/SVG/panels/panel_purple.svg",
+     "slice_margins_1x": {
+      "left": 72,
+      "top": 72,
+      "right": 72,
+      "bottom": 80
+     },
+     "slice_center_1x": [
+      72,
+      72,
+      440,
+      432
+     ],
+     "slice_center_2x": [
+      144,
+      144,
+      880,
+      864
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(72, 72, 440, 432)",
+      "SliceCenter_2x": "Rect.new(144, 144, 880, 864) with SliceScale = 0.5"
+     },
+     "suggested_use": "Window background panel (9-slice). Put content inside the inner body, about 34-44 px in from each edge at 1x. Note: keep content inside the inner body (about 34 px in from each edge at 1x)"
+    },
+    {
+     "file": "UI/PNG@1x/panels/header_title_passes.png",
+     "category": "panels",
+     "width": 460,
+     "height": 112,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/panels/header_title_passes@2x.png",
+     "svg": "UI/SVG/panels/header_title_passes.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Title banner with baked-in title text, centred on the top edge of a window. Keep aspect ratio."
+    },
+    {
+     "file": "UI/PNG@1x/cards/card_pass_purple.png",
+     "category": "cards",
+     "width": 260,
+     "height": 340,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/cards/card_pass_purple@2x.png",
+     "svg": "UI/SVG/cards/card_pass_purple.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Game pass card in the shop grid. Keep aspect ratio (Fit)."
+    },
+    {
+     "file": "UI/PNG@1x/cards/card_product_gold.png",
+     "category": "cards",
+     "width": 240,
+     "height": 300,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/cards/card_product_gold@2x.png",
+     "svg": "UI/SVG/cards/card_product_gold.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Developer product card in the shop grid. Keep aspect ratio (Fit)."
+    },
+    {
+     "file": "UI/PNG@1x/tags/tag_best_value.png",
+     "category": "tags",
+     "width": 280,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/tags/tag_best_value@2x.png",
+     "svg": "UI/SVG/tags/tag_best_value.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Label tag (Best Value, event name)."
+    },
+    {
+     "file": "UI/PNG@1x/bursts/burst_50_off.png",
+     "category": "bursts",
+     "width": 160,
+     "height": 160,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/bursts/burst_50_off@2x.png",
+     "svg": "UI/SVG/bursts/burst_50_off.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Sale starburst badge on a card corner."
+    },
+    {
+     "file": "UI/PNG@1x/price/price_plate_gold.png",
+     "category": "price",
+     "width": 240,
+     "height": 80,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/price/price_plate_gold@2x.png",
+     "svg": "UI/SVG/price/price_plate_gold.svg",
+     "slice_margins_1x": {
+      "left": 64,
+      "top": 30,
+      "right": 30,
+      "bottom": 40
+     },
+     "slice_center_1x": [
+      64,
+      30,
+      210,
+      40
+     ],
+     "slice_center_2x": [
+      128,
+      60,
+      420,
+      80
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(64, 30, 210, 40)",
+      "SliceCenter_2x": "Rect.new(128, 60, 420, 80) with SliceScale = 0.5"
+     },
+     "suggested_use": "Price plate with currency socket on the left. Stretch width only. Note: stretch WIDTH only (keep the image height); the left margin holds the currency socket"
+    },
+    {
+     "file": "UI/PNG@1x/toasts/toast_purchased.png",
+     "category": "toasts",
+     "width": 480,
+     "height": 112,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/toasts/toast_purchased@2x.png",
+     "svg": "UI/SVG/toasts/toast_purchased.svg",
+     "slice_margins_1x": {
+      "left": 124,
+      "top": 40,
+      "right": 40,
+      "bottom": 48
+     },
+     "slice_center_1x": [
+      124,
+      40,
+      440,
+      64
+     ],
+     "slice_center_2x": [
+      248,
+      80,
+      880,
+      128
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(124, 40, 440, 64)",
+      "SliceCenter_2x": "Rect.new(248, 80, 880, 128) with SliceScale = 0.5"
+     },
+     "suggested_use": "Notification toast near the top of the screen. Note: stretch WIDTH only (keep the image height); the icon sits in the left margin"
+    },
+    {
+     "file": "UI/PNG@1x/ribbons/ribbon_corner_sale.png",
+     "category": "ribbons",
+     "width": 160,
+     "height": 160,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/ribbons/ribbon_corner_sale@2x.png",
+     "svg": "UI/SVG/ribbons/ribbon_corner_sale.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Corner sale ribbon, top-right of a card. Note: place at the card's top-right corner"
+    },
+    {
+     "file": "UI/PNG@1x/hud-buttons/hud_store.png",
+     "category": "hud-buttons",
+     "width": 160,
+     "height": 176,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/hud-buttons/hud_store@2x.png",
+     "svg": "UI/SVG/hud-buttons/hud_store.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "HUD side menu button (icon + label baked in). Keep aspect ratio."
+    }
+   ],
+   "icons": [
+    {
+     "file": "Icons/PNG-256/bundle_box.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/bundle_box.png",
+     "file_128": "Icons/PNG-128/bundle_box.png",
+     "svg": "Icons/SVG/bundle_box.svg",
+     "suggested_use": "bundle box icon."
+    },
+    {
+     "file": "Icons/PNG-256/check.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/check.png",
+     "file_128": "Icons/PNG-128/check.png",
+     "svg": "Icons/SVG/check.svg",
+     "suggested_use": "check icon."
+    },
+    {
+     "file": "Icons/PNG-256/coin.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/coin.png",
+     "file_128": "Icons/PNG-128/coin.png",
+     "svg": "Icons/SVG/coin.svg",
+     "suggested_use": "Coins currency icon next to the coin counter or price."
+    },
+    {
+     "file": "Icons/PNG-256/gem.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/gem.png",
+     "file_128": "Icons/PNG-128/gem.png",
+     "svg": "Icons/SVG/gem.svg",
+     "suggested_use": "Gems (premium currency) icon next to the gem counter or price."
+    },
+    {
+     "file": "Icons/PNG-256/money_bag.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/money_bag.png",
+     "file_128": "Icons/PNG-128/money_bag.png",
+     "svg": "Icons/SVG/money_bag.svg",
+     "suggested_use": "money bag icon."
+    },
+    {
+     "file": "Icons/PNG-256/sale_tag.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/sale_tag.png",
+     "file_128": "Icons/PNG-128/sale_tag.png",
+     "svg": "Icons/SVG/sale_tag.svg",
+     "suggested_use": "sale tag icon."
+    },
+    {
+     "file": "Icons/PNG-256/shopping_bag.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/shopping_bag.png",
+     "file_128": "Icons/PNG-128/shopping_bag.png",
+     "svg": "Icons/SVG/shopping_bag.svg",
+     "suggested_use": "shopping bag icon."
+    },
+    {
+     "file": "Icons/PNG-256/vip.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/vip.png",
+     "file_128": "Icons/PNG-128/vip.png",
+     "svg": "Icons/SVG/vip.svg",
+     "suggested_use": "vip icon."
+    },
+    {
+     "file": "Pass-and-Product-Icons/Round-256/developer-products/product_coins_tier3.png",
+     "category": "developer-products",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Pass-and-Product-Icons/Round-512/developer-products/product_coins_tier3.png",
+     "file_upload_512": "Pass-and-Product-Icons/Upload-512/developer-products/product_coins_tier3.png",
+     "svg": "Pass-and-Product-Icons/SVG/developer-products/product_coins_tier3.svg",
+     "suggested_use": "Developer product tile (coins tier3), ready for the Roblox upload size."
+    },
+    {
+     "file": "Pass-and-Product-Icons/Round-256/developer-products/product_starter_pack.png",
+     "category": "developer-products",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Pass-and-Product-Icons/Round-512/developer-products/product_starter_pack.png",
+     "file_upload_512": "Pass-and-Product-Icons/Upload-512/developer-products/product_starter_pack.png",
+     "svg": "Pass-and-Product-Icons/SVG/developer-products/product_starter_pack.svg",
+     "suggested_use": "Developer product tile (starter pack), ready for the Roblox upload size."
+    },
+    {
+     "file": "Pass-and-Product-Icons/Round-256/game-passes/pass_auto_collect.png",
+     "category": "game-passes",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Pass-and-Product-Icons/Round-512/game-passes/pass_auto_collect.png",
+     "file_upload_512": "Pass-and-Product-Icons/Upload-512/game-passes/pass_auto_collect.png",
+     "svg": "Pass-and-Product-Icons/SVG/game-passes/pass_auto_collect.svg",
+     "suggested_use": "Game pass tile (auto collect), ready for the Roblox upload size."
+    },
+    {
+     "file": "Pass-and-Product-Icons/Round-256/game-passes/pass_extra_pet_slots.png",
+     "category": "game-passes",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Pass-and-Product-Icons/Round-512/game-passes/pass_extra_pet_slots.png",
+     "file_upload_512": "Pass-and-Product-Icons/Upload-512/game-passes/pass_extra_pet_slots.png",
+     "svg": "Pass-and-Product-Icons/SVG/game-passes/pass_extra_pet_slots.svg",
+     "suggested_use": "Game pass tile (extra pet slots), ready for the Roblox upload size."
+    },
+    {
+     "file": "Pass-and-Product-Icons/Round-256/game-passes/pass_vip.png",
+     "category": "game-passes",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Pass-and-Product-Icons/Round-512/game-passes/pass_vip.png",
+     "file_upload_512": "Pass-and-Product-Icons/Upload-512/game-passes/pass_vip.png",
+     "svg": "Pass-and-Product-Icons/SVG/game-passes/pass_vip.svg",
+     "suggested_use": "Game pass tile (vip), ready for the Roblox upload size."
+    },
+    {
+     "file": "Pass-and-Product-Icons/Round-256/game-passes/pass_x2_coins.png",
+     "category": "game-passes",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Pass-and-Product-Icons/Round-512/game-passes/pass_x2_coins.png",
+     "file_upload_512": "Pass-and-Product-Icons/Upload-512/game-passes/pass_x2_coins.png",
+     "svg": "Pass-and-Product-Icons/SVG/game-passes/pass_x2_coins.svg",
+     "suggested_use": "Game pass tile (x2 coins), ready for the Roblox upload size."
+    }
+   ]
+  },
+  {
+   "id": "winter-event-ui-kit-lite",
+   "name": "Winter Event UI Kit LITE",
+   "kind": "ui+icons",
+   "free_page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-winter-event-ui-kit-free/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill",
+   "license": "Clermont Pixel Co. LITE license (LICENSE.txt in the download): use in your own games, including commercial ones; do not redistribute the files.",
+   "full_kit": {
+    "name": "Winter Event UI Kit",
+    "contents": "124 UI pieces, 40 icons, 4 event screens + HUD",
+    "page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-winter-event-ui-kit/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill"
+   },
+   "ui_count": 18,
+   "icon_count": 8,
+   "ui": [
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_candy_normal.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_candy_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_candy_normal.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice.",
+     "states": {
+      "hover": "UI/PNG@1x/buttons/button_wide_candy_hover.png",
+      "pressed": "UI/PNG@1x/buttons/button_wide_candy_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_candy_hover.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_candy_hover@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_candy_hover.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_candy_pressed.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_candy_pressed@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_candy_pressed.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_pine_normal.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_pine_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_pine_normal.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice.",
+     "states": {
+      "hover": "UI/PNG@1x/buttons/button_wide_pine_hover.png",
+      "pressed": "UI/PNG@1x/buttons/button_wide_pine_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_pine_hover.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_pine_hover@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_pine_hover.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_pine_pressed.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_pine_pressed@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_pine_pressed.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_square_ice_normal.png",
+     "category": "buttons",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_square_ice_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_square_ice_normal.svg",
+     "slice_margins_1x": {
+      "left": 42,
+      "top": 60,
+      "right": 42,
+      "bottom": 56
+     },
+     "slice_center_1x": [
+      42,
+      60,
+      86,
+      72
+     ],
+     "slice_center_2x": [
+      84,
+      120,
+      172,
+      144
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(42, 60, 86, 72)",
+      "SliceCenter_2x": "Rect.new(84, 120, 172, 144) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_round_candy_normal.png",
+     "category": "buttons",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/buttons/button_round_candy_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_round_candy_normal.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice."
+    },
+    {
+     "file": "UI/PNG@1x/close-back/close_square_normal.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/close_square_normal@2x.png",
+     "svg": "UI/SVG/close-back/close_square_normal.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Close (X) or back button in a window corner. Keep square: ScaleType Fit + UIAspectRatioConstraint 1."
+    },
+    {
+     "file": "UI/PNG@1x/panels/panel_ice.png",
+     "category": "panels",
+     "width": 512,
+     "height": 512,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/panel_ice@2x.png",
+     "svg": "UI/SVG/panels/panel_ice.svg",
+     "slice_margins_1x": {
+      "left": 72,
+      "top": 72,
+      "right": 72,
+      "bottom": 80
+     },
+     "slice_center_1x": [
+      72,
+      72,
+      440,
+      432
+     ],
+     "slice_center_2x": [
+      144,
+      144,
+      880,
+      864
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(72, 72, 440, 432)",
+      "SliceCenter_2x": "Rect.new(144, 144, 880, 864) with SliceScale = 0.5"
+     },
+     "suggested_use": "Window background panel (9-slice). Put content inside the inner body, about 34-44 px in from each edge at 1x. Note: snow cap + scallops stretch with the image; keep content below the cap"
+    },
+    {
+     "file": "UI/PNG@1x/panels/header_title_event.png",
+     "category": "panels",
+     "width": 460,
+     "height": 112,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/panels/header_title_event@2x.png",
+     "svg": "UI/SVG/panels/header_title_event.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Title banner with baked-in title text, centred on the top edge of a window. Keep aspect ratio."
+    },
+    {
+     "file": "UI/PNG@1x/panels/slot_gift_closed.png",
+     "category": "panels",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/slot_gift_closed@2x.png",
+     "svg": "UI/SVG/panels/slot_gift_closed.svg",
+     "slice_margins_1x": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+     },
+     "slice_center_1x": [
+      34,
+      34,
+      94,
+      94
+     ],
+     "slice_center_2x": [
+      68,
+      68,
+      188,
+      188
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(34, 34, 94, 94)",
+      "SliceCenter_2x": "Rect.new(68, 68, 188, 188) with SliceScale = 0.5"
+     },
+     "suggested_use": "Inventory / item grid slot (9-slice). Swap normal -> selected when picked."
+    },
+    {
+     "file": "UI/PNG@1x/panels/slot_gift_ready.png",
+     "category": "panels",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/slot_gift_ready@2x.png",
+     "svg": "UI/SVG/panels/slot_gift_ready.svg",
+     "slice_margins_1x": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+     },
+     "slice_center_1x": [
+      34,
+      34,
+      94,
+      94
+     ],
+     "slice_center_2x": [
+      68,
+      68,
+      188,
+      188
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(34, 34, 94, 94)",
+      "SliceCenter_2x": "Rect.new(68, 68, 188, 188) with SliceScale = 0.5"
+     },
+     "suggested_use": "Inventory / item grid slot (9-slice). Swap normal -> selected when picked."
+    },
+    {
+     "file": "UI/PNG@1x/progress/progress_track.png",
+     "category": "progress",
+     "width": 400,
+     "height": 64,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/progress/progress_track@2x.png",
+     "svg": "UI/SVG/progress/progress_track.svg",
+     "slice_margins_1x": {
+      "left": 32,
+      "top": 29,
+      "right": 32,
+      "bottom": 29
+     },
+     "slice_center_1x": [
+      32,
+      29,
+      368,
+      35
+     ],
+     "slice_center_2x": [
+      64,
+      58,
+      736,
+      70
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(32, 29, 368, 35)",
+      "SliceCenter_2x": "Rect.new(64, 58, 736, 70) with SliceScale = 0.5"
+     },
+     "suggested_use": "Progress / XP / rebirth bar: fill ImageLabel inside the track, tween fill Size X scale 0..1."
+    },
+    {
+     "file": "UI/PNG@1x/progress/progress_fill_candy.png",
+     "category": "progress",
+     "width": 400,
+     "height": 64,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/progress/progress_fill_candy@2x.png",
+     "svg": "UI/SVG/progress/progress_fill_candy.svg",
+     "slice_margins_1x": {
+      "left": 32,
+      "top": 29,
+      "right": 32,
+      "bottom": 29
+     },
+     "slice_center_1x": [
+      32,
+      29,
+      368,
+      35
+     ],
+     "slice_center_2x": [
+      64,
+      58,
+      736,
+      70
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(32, 29, 368, 35)",
+      "SliceCenter_2x": "Rect.new(64, 58, 736, 70) with SliceScale = 0.5"
+     },
+     "suggested_use": "Progress / XP / rebirth bar: fill ImageLabel inside the track, tween fill Size X scale 0..1."
+    },
+    {
+     "file": "UI/PNG@1x/tags/tag_winter_event.png",
+     "category": "tags",
+     "width": 300,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/tags/tag_winter_event@2x.png",
+     "svg": "UI/SVG/tags/tag_winter_event.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Label tag (Best Value, event name)."
+    },
+    {
+     "file": "UI/PNG@1x/stat-bars/tokenbar_snowflakes.png",
+     "category": "stat-bars",
+     "width": 448,
+     "height": 112,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/stat-bars/tokenbar_snowflakes@2x.png",
+     "svg": "UI/SVG/stat-bars/tokenbar_snowflakes.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Currency / stat counter pill in the HUD (icon on the left, number, optional + button on the right)."
+    },
+    {
+     "file": "UI/PNG@1x/hud-buttons/hud_event.png",
+     "category": "hud-buttons",
+     "width": 160,
+     "height": 176,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/hud-buttons/hud_event@2x.png",
+     "svg": "UI/SVG/hud-buttons/hud_event.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "HUD side menu button (icon + label baked in). Keep aspect ratio."
+    }
+   ],
+   "icons": [
+    {
+     "file": "Icons/PNG-256/candy_cane.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/candy_cane.png",
+     "file_128": "Icons/PNG-128/candy_cane.png",
+     "svg": "Icons/SVG/candy_cane.svg",
+     "suggested_use": "candy cane icon."
+    },
+    {
+     "file": "Icons/PNG-256/coin_winter.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/coin_winter.png",
+     "file_128": "Icons/PNG-128/coin_winter.png",
+     "svg": "Icons/SVG/coin_winter.svg",
+     "suggested_use": "coin winter icon."
+    },
+    {
+     "file": "Icons/PNG-256/gift_red.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/gift_red.png",
+     "file_128": "Icons/PNG-128/gift_red.png",
+     "svg": "Icons/SVG/gift_red.svg",
+     "suggested_use": "gift red icon."
+    },
+    {
+     "file": "Icons/PNG-256/hot_cocoa.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/hot_cocoa.png",
+     "file_128": "Icons/PNG-128/hot_cocoa.png",
+     "svg": "Icons/SVG/hot_cocoa.svg",
+     "suggested_use": "hot cocoa icon."
+    },
+    {
+     "file": "Icons/PNG-256/ornament_red.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/ornament_red.png",
+     "file_128": "Icons/PNG-128/ornament_red.png",
+     "svg": "Icons/SVG/ornament_red.svg",
+     "suggested_use": "ornament red icon."
+    },
+    {
+     "file": "Icons/PNG-256/pine_tree.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/pine_tree.png",
+     "file_128": "Icons/PNG-128/pine_tree.png",
+     "svg": "Icons/SVG/pine_tree.svg",
+     "suggested_use": "pine tree icon."
+    },
+    {
+     "file": "Icons/PNG-256/snowflake_ice.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/snowflake_ice.png",
+     "file_128": "Icons/PNG-128/snowflake_ice.png",
+     "svg": "Icons/SVG/snowflake_ice.svg",
+     "suggested_use": "snowflake ice icon."
+    },
+    {
+     "file": "Icons/PNG-256/snowman.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/snowman.png",
+     "file_128": "Icons/PNG-128/snowman.png",
+     "svg": "Icons/SVG/snowman.svg",
+     "suggested_use": "snowman icon."
+    }
+   ]
+  },
+  {
+   "id": "fishing-simulator-ui-kit-lite",
+   "name": "Fishing Simulator UI Kit LITE",
+   "kind": "ui+icons",
+   "free_page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-fishing-simulator-ui-kit-free/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill",
+   "license": "Clermont Pixel Co. LITE license (LICENSE.txt in the download): use in your own games, including commercial ones; do not redistribute the files.",
+   "full_kit": {
+    "name": "Fishing Simulator UI Kit",
+    "contents": "177 UI pieces, 86 icons, 6 screens (catch popup, rarity frames, shops, reel meter)",
+    "page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-fishing-simulator-ui-kit/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill"
+   },
+   "ui_count": 31,
+   "icon_count": 10,
+   "ui": [
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_green_normal.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_green_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_green_normal.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice.",
+     "states": {
+      "hover": "UI/PNG@1x/buttons/button_wide_green_hover.png",
+      "pressed": "UI/PNG@1x/buttons/button_wide_green_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_green_hover.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_green_hover@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_green_hover.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_green_pressed.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_green_pressed@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_green_pressed.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_blue_normal.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_blue_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_blue_normal.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice.",
+     "states": {
+      "hover": "UI/PNG@1x/buttons/button_wide_blue_hover.png",
+      "pressed": "UI/PNG@1x/buttons/button_wide_blue_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_blue_hover.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_blue_hover@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_blue_hover.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_wide_blue_pressed.png",
+     "category": "buttons",
+     "width": 320,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_wide_blue_pressed@2x.png",
+     "svg": "UI/SVG/buttons/button_wide_blue_pressed.svg",
+     "slice_margins_1x": {
+      "left": 54,
+      "top": 58,
+      "right": 54,
+      "bottom": 66
+     },
+     "slice_center_1x": [
+      54,
+      58,
+      266,
+      62
+     ],
+     "slice_center_2x": [
+      108,
+      116,
+      532,
+      124
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(54, 58, 266, 62)",
+      "SliceCenter_2x": "Rect.new(108, 116, 532, 124) with SliceScale = 0.5"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/buttons/button_square_green_normal.png",
+     "category": "buttons",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/buttons/button_square_green_normal@2x.png",
+     "svg": "UI/SVG/buttons/button_square_green_normal.svg",
+     "slice_margins_1x": {
+      "left": 42,
+      "top": 60,
+      "right": 42,
+      "bottom": 56
+     },
+     "slice_center_1x": [
+      42,
+      60,
+      86,
+      72
+     ],
+     "slice_center_2x": [
+      84,
+      120,
+      172,
+      144
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(42, 60, 86, 72)",
+      "SliceCenter_2x": "Rect.new(84, 120, 172, 144) with SliceScale = 0.5"
+     },
+     "suggested_use": "Action button (buy, claim, equip, play). ImageButton with Image=_normal, HoverImage=_hover, PressedImage=_pressed, AutoButtonColor=false. 9-slice."
+    },
+    {
+     "file": "UI/PNG@1x/close-back/close_square_normal.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/close_square_normal@2x.png",
+     "svg": "UI/SVG/close-back/close_square_normal.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Close (X) or back button in a window corner. Keep square: ScaleType Fit + UIAspectRatioConstraint 1.",
+     "states": {
+      "hover": "UI/PNG@1x/close-back/close_square_hover.png",
+      "pressed": "UI/PNG@1x/close-back/close_square_pressed.png"
+     }
+    },
+    {
+     "file": "UI/PNG@1x/close-back/close_square_hover.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/close_square_hover@2x.png",
+     "svg": "UI/SVG/close-back/close_square_hover.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/close-back/close_square_pressed.png",
+     "category": "close-back",
+     "width": 128,
+     "height": 128,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/close-back/close_square_pressed@2x.png",
+     "svg": "UI/SVG/close-back/close_square_pressed.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "State image for the matching _normal button (HoverImage / PressedImage). Same canvas size, so nothing jumps."
+    },
+    {
+     "file": "UI/PNG@1x/panels/panel_ocean.png",
+     "category": "panels",
+     "width": 512,
+     "height": 512,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/panel_ocean@2x.png",
+     "svg": "UI/SVG/panels/panel_ocean.svg",
+     "slice_margins_1x": {
+      "left": 72,
+      "top": 72,
+      "right": 72,
+      "bottom": 80
+     },
+     "slice_center_1x": [
+      72,
+      72,
+      440,
+      432
+     ],
+     "slice_center_2x": [
+      144,
+      144,
+      880,
+      864
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(72, 72, 440, 432)",
+      "SliceCenter_2x": "Rect.new(144, 144, 880, 864) with SliceScale = 0.5"
+     },
+     "suggested_use": "Window background panel (9-slice). Put content inside the inner body, about 34-44 px in from each edge at 1x."
+    },
+    {
+     "file": "UI/PNG@1x/panels/header_ocean.png",
+     "category": "panels",
+     "width": 400,
+     "height": 112,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/panels/header_ocean@2x.png",
+     "svg": "UI/SVG/panels/header_ocean.svg",
+     "slice_margins_1x": {
+      "left": 50,
+      "top": 42,
+      "right": 50,
+      "bottom": 62
+     },
+     "slice_center_1x": [
+      50,
+      42,
+      350,
+      50
+     ],
+     "slice_center_2x": [
+      100,
+      84,
+      700,
+      100
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(50, 42, 350, 50)",
+      "SliceCenter_2x": "Rect.new(100, 84, 700, 100) with SliceScale = 0.5"
+     },
+     "suggested_use": "Blank header bar for your own title TextLabel (9-slice)."
+    },
+    {
+     "file": "UI/PNG@1x/panels/header_title_catch.png",
+     "category": "panels",
+     "width": 460,
+     "height": 112,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/panels/header_title_catch@2x.png",
+     "svg": "UI/SVG/panels/header_title_catch.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Title banner with baked-in title text, centred on the top edge of a window. Keep aspect ratio."
+    },
+    {
+     "file": "UI/PNG@1x/rarity/rarity_common.png",
+     "category": "rarity",
+     "width": 240,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/rarity/rarity_common@2x.png",
+     "svg": "UI/SVG/rarity/rarity_common.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Rarity tag (Common / Rare / Legendary) or rarity-coloured slot."
+    },
+    {
+     "file": "UI/PNG@1x/rarity/rarity_rare.png",
+     "category": "rarity",
+     "width": 240,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/rarity/rarity_rare@2x.png",
+     "svg": "UI/SVG/rarity/rarity_rare.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Rarity tag (Common / Rare / Legendary) or rarity-coloured slot."
+    },
+    {
+     "file": "UI/PNG@1x/rarity/rarity_legendary.png",
+     "category": "rarity",
+     "width": 240,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/rarity/rarity_legendary@2x.png",
+     "svg": "UI/SVG/rarity/rarity_legendary.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Rarity tag (Common / Rare / Legendary) or rarity-coloured slot."
+    },
+    {
+     "file": "UI/PNG@1x/rarity/rarity_slot_common.png",
+     "category": "rarity",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/rarity/rarity_slot_common@2x.png",
+     "svg": "UI/SVG/rarity/rarity_slot_common.svg",
+     "slice_margins_1x": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+     },
+     "slice_center_1x": [
+      34,
+      34,
+      94,
+      94
+     ],
+     "slice_center_2x": [
+      68,
+      68,
+      188,
+      188
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(34, 34, 94, 94)",
+      "SliceCenter_2x": "Rect.new(68, 68, 188, 188) with SliceScale = 0.5"
+     },
+     "suggested_use": "Rarity tag (Common / Rare / Legendary) or rarity-coloured slot."
+    },
+    {
+     "file": "UI/PNG@1x/rarity/rarity_slot_rare.png",
+     "category": "rarity",
+     "width": 128,
+     "height": 128,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/rarity/rarity_slot_rare@2x.png",
+     "svg": "UI/SVG/rarity/rarity_slot_rare.svg",
+     "slice_margins_1x": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+     },
+     "slice_center_1x": [
+      34,
+      34,
+      94,
+      94
+     ],
+     "slice_center_2x": [
+      68,
+      68,
+      188,
+      188
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(34, 34, 94, 94)",
+      "SliceCenter_2x": "Rect.new(68, 68, 188, 188) with SliceScale = 0.5"
+     },
+     "suggested_use": "Rarity tag (Common / Rare / Legendary) or rarity-coloured slot."
+    },
+    {
+     "file": "UI/PNG@1x/cards/fish_card_rare.png",
+     "category": "cards",
+     "width": 224,
+     "height": 288,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/cards/fish_card_rare@2x.png",
+     "svg": "UI/SVG/cards/fish_card_rare.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Pet / item showcase card. Keep aspect ratio (Fit)."
+    },
+    {
+     "file": "UI/PNG@1x/shop-cards/rod_card_rare.png",
+     "category": "shop-cards",
+     "width": 224,
+     "height": 288,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/shop-cards/rod_card_rare@2x.png",
+     "svg": "UI/SVG/shop-cards/rod_card_rare.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Shop item card. Keep aspect ratio (Fit)."
+    },
+    {
+     "file": "UI/PNG@1x/currency/statbar_coins.png",
+     "category": "currency",
+     "width": 448,
+     "height": 112,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/currency/statbar_coins@2x.png",
+     "svg": "UI/SVG/currency/statbar_coins.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Currency / stat counter pill in the HUD."
+    },
+    {
+     "file": "UI/PNG@1x/progress/progress_track.png",
+     "category": "progress",
+     "width": 400,
+     "height": 64,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/progress/progress_track@2x.png",
+     "svg": "UI/SVG/progress/progress_track.svg",
+     "slice_margins_1x": {
+      "left": 32,
+      "top": 29,
+      "right": 32,
+      "bottom": 29
+     },
+     "slice_center_1x": [
+      32,
+      29,
+      368,
+      35
+     ],
+     "slice_center_2x": [
+      64,
+      58,
+      736,
+      70
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(32, 29, 368, 35)",
+      "SliceCenter_2x": "Rect.new(64, 58, 736, 70) with SliceScale = 0.5"
+     },
+     "suggested_use": "Progress / XP / rebirth bar: fill ImageLabel inside the track, tween fill Size X scale 0..1. Note: Fill sits inside the track; tween the fill's Size X scale from 0 to 1."
+    },
+    {
+     "file": "UI/PNG@1x/progress/progress_fill_green.png",
+     "category": "progress",
+     "width": 400,
+     "height": 64,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/progress/progress_fill_green@2x.png",
+     "svg": "UI/SVG/progress/progress_fill_green.svg",
+     "slice_margins_1x": {
+      "left": 32,
+      "top": 29,
+      "right": 32,
+      "bottom": 29
+     },
+     "slice_center_1x": [
+      32,
+      29,
+      368,
+      35
+     ],
+     "slice_center_2x": [
+      64,
+      58,
+      736,
+      70
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(32, 29, 368, 35)",
+      "SliceCenter_2x": "Rect.new(64, 58, 736, 70) with SliceScale = 0.5"
+     },
+     "suggested_use": "Progress / XP / rebirth bar: fill ImageLabel inside the track, tween fill Size X scale 0..1. Note: Fill sits inside the track; tween the fill's Size X scale from 0 to 1."
+    },
+    {
+     "file": "UI/PNG@1x/toggles/toggle_on.png",
+     "category": "toggles",
+     "width": 176,
+     "height": 96,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/toggles/toggle_on@2x.png",
+     "svg": "UI/SVG/toggles/toggle_on.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Settings on/off switch. Keep aspect ratio 176:96."
+    },
+    {
+     "file": "UI/PNG@1x/toggles/toggle_off.png",
+     "category": "toggles",
+     "width": 176,
+     "height": 96,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/toggles/toggle_off@2x.png",
+     "svg": "UI/SVG/toggles/toggle_off.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Settings on/off switch. Keep aspect ratio 176:96."
+    },
+    {
+     "file": "UI/PNG@1x/toasts/toast_success.png",
+     "category": "toasts",
+     "width": 480,
+     "height": 112,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/toasts/toast_success@2x.png",
+     "svg": "UI/SVG/toasts/toast_success.svg",
+     "slice_margins_1x": {
+      "left": 124,
+      "top": 40,
+      "right": 40,
+      "bottom": 48
+     },
+     "slice_center_1x": [
+      124,
+      40,
+      440,
+      64
+     ],
+     "slice_center_2x": [
+      248,
+      80,
+      880,
+      128
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(124, 40, 440, 64)",
+      "SliceCenter_2x": "Rect.new(248, 80, 880, 128) with SliceScale = 0.5"
+     },
+     "suggested_use": "Notification toast near the top of the screen. Note: Icon toasts (non-blank) sit in the left margin: stretch WIDTH only. Use the _blank versions to put your own icon."
+    },
+    {
+     "file": "UI/PNG@1x/hud-buttons/hud_shop.png",
+     "category": "hud-buttons",
+     "width": 160,
+     "height": 176,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/hud-buttons/hud_shop@2x.png",
+     "svg": "UI/SVG/hud-buttons/hud_shop.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "HUD side menu button (icon + label baked in). Keep aspect ratio."
+    },
+    {
+     "file": "UI/PNG@1x/fishing-meter/reel_track_vertical.png",
+     "category": "fishing-meter",
+     "width": 96,
+     "height": 512,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/fishing-meter/reel_track_vertical@2x.png",
+     "svg": "UI/SVG/fishing-meter/reel_track_vertical.svg",
+     "slice_margins_1x": {
+      "left": 36,
+      "top": 40,
+      "right": 36,
+      "bottom": 40
+     },
+     "slice_center_1x": [
+      36,
+      40,
+      60,
+      472
+     ],
+     "slice_center_2x": [
+      72,
+      80,
+      120,
+      944
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(36, 40, 60, 472)",
+      "SliceCenter_2x": "Rect.new(72, 80, 120, 944) with SliceScale = 0.5"
+     },
+     "suggested_use": "Fishing reel / cast meter. Note: Vertical meter: stretch HEIGHT (keep width). The left/right margins hold the rounded caps."
+    },
+    {
+     "file": "UI/PNG@1x/fishing-meter/reel_zone_green.png",
+     "category": "fishing-meter",
+     "width": 72,
+     "height": 200,
+     "nine_slice": true,
+     "file_2x": "UI/PNG@2x/fishing-meter/reel_zone_green@2x.png",
+     "svg": "UI/SVG/fishing-meter/reel_zone_green.svg",
+     "slice_margins_1x": {
+      "left": 30,
+      "top": 30,
+      "right": 30,
+      "bottom": 30
+     },
+     "slice_center_1x": [
+      30,
+      30,
+      42,
+      170
+     ],
+     "slice_center_2x": [
+      60,
+      60,
+      84,
+      340
+     ],
+     "slice_scale_2x": 0.5,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Slice",
+      "SliceCenter_1x": "Rect.new(30, 30, 42, 170)",
+      "SliceCenter_2x": "Rect.new(60, 60, 84, 340) with SliceScale = 0.5"
+     },
+     "suggested_use": "Fishing reel / cast meter. Note: Catch zone: stretch HEIGHT to change zone size, keep width."
+    },
+    {
+     "file": "UI/PNG@1x/fishing-meter/reel_fish_marker.png",
+     "category": "fishing-meter",
+     "width": 96,
+     "height": 96,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/fishing-meter/reel_fish_marker@2x.png",
+     "svg": "UI/SVG/fishing-meter/reel_fish_marker.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Fishing reel / cast meter."
+    },
+    {
+     "file": "UI/PNG@1x/fishing-meter/cast_power_bar.png",
+     "category": "fishing-meter",
+     "width": 448,
+     "height": 80,
+     "nine_slice": false,
+     "file_2x": "UI/PNG@2x/fishing-meter/cast_power_bar@2x.png",
+     "svg": "UI/SVG/fishing-meter/cast_power_bar.svg",
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "not 9-slice: keep its aspect ratio"
+     },
+     "suggested_use": "Fishing reel / cast meter."
+    }
+   ],
+   "icons": [
+    {
+     "file": "Icons/PNG-256/bait_worm.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/bait_worm.png",
+     "file_128": "Icons/PNG-128/bait_worm.png",
+     "svg": "Icons/SVG/bait_worm.svg",
+     "suggested_use": "bait worm icon."
+    },
+    {
+     "file": "Icons/PNG-256/bobber.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/bobber.png",
+     "file_128": "Icons/PNG-128/bobber.png",
+     "svg": "Icons/SVG/bobber.svg",
+     "suggested_use": "bobber icon."
+    },
+    {
+     "file": "Icons/PNG-256/chest.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/chest.png",
+     "file_128": "Icons/PNG-128/chest.png",
+     "svg": "Icons/SVG/chest.svg",
+     "suggested_use": "chest icon."
+    },
+    {
+     "file": "Icons/PNG-256/coin.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/coin.png",
+     "file_128": "Icons/PNG-128/coin.png",
+     "svg": "Icons/SVG/coin.svg",
+     "suggested_use": "Coins currency icon next to the coin counter or price."
+    },
+    {
+     "file": "Icons/PNG-256/fish_clownfish.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/fish_clownfish.png",
+     "file_128": "Icons/PNG-128/fish_clownfish.png",
+     "svg": "Icons/SVG/fish_clownfish.svg",
+     "suggested_use": "fish clownfish icon."
+    },
+    {
+     "file": "Icons/PNG-256/fish_minnow.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/fish_minnow.png",
+     "file_128": "Icons/PNG-128/fish_minnow.png",
+     "svg": "Icons/SVG/fish_minnow.svg",
+     "suggested_use": "fish minnow icon."
+    },
+    {
+     "file": "Icons/PNG-256/fish_shark.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/fish_shark.png",
+     "file_128": "Icons/PNG-128/fish_shark.png",
+     "svg": "Icons/SVG/fish_shark.svg",
+     "suggested_use": "fish shark icon."
+    },
+    {
+     "file": "Icons/PNG-256/gem.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/gem.png",
+     "file_128": "Icons/PNG-128/gem.png",
+     "svg": "Icons/SVG/gem.svg",
+     "suggested_use": "Gems (premium currency) icon next to the gem counter or price."
+    },
+    {
+     "file": "Icons/PNG-256/hook.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/hook.png",
+     "file_128": "Icons/PNG-128/hook.png",
+     "svg": "Icons/SVG/hook.svg",
+     "suggested_use": "hook icon."
+    },
+    {
+     "file": "Icons/PNG-256/rod_rare.png",
+     "category": "icons",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/rod_rare.png",
+     "file_128": "Icons/PNG-128/rod_rare.png",
+     "svg": "Icons/SVG/rod_rare.svg",
+     "suggested_use": "rod rare icon."
+    }
+   ]
+  },
+  {
+   "id": "game-icons-pack-lite",
+   "name": "Roblox Game Icons Pack LITE (20 icons)",
+   "kind": "icons",
+   "free_page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-game-icons-pack-free/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill",
+   "license": "Clermont Pixel Co. LITE license (LICENSE.txt in the download): use in your own games, including commercial ones; do not redistribute the files.",
+   "full_kit": {
+    "name": "Roblox Game Icons Pack",
+    "contents": "150 icons in 9 categories, PNG 512/256/128 + SVG, 512 px game pass tiles",
+    "page": "https://clermont-sheets.pages.dev/pixel/roblox-ui-kits/roblox-game-icons-pack/?utm_source=github&utm_medium=referral&utm_campaign=agent-skill"
+   },
+   "ui_count": 0,
+   "icon_count": 20,
+   "ui": [],
+   "icons": [
+    {
+     "file": "Icons/PNG-256/boosts/mult_x2.png",
+     "category": "Boosts & Potions",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/boosts/mult_x2.png",
+     "svg": "Icons/SVG/boosts/mult_x2.svg",
+     "suggested_use": "Boosts & Potions icon."
+    },
+    {
+     "file": "Icons/PNG-256/boosts/potion_luck.png",
+     "category": "Boosts & Potions",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/boosts/potion_luck.png",
+     "svg": "Icons/SVG/boosts/potion_luck.svg",
+     "suggested_use": "Boosts & Potions icon."
+    },
+    {
+     "file": "Icons/PNG-256/boosts/potion_speed.png",
+     "category": "Boosts & Potions",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/boosts/potion_speed.png",
+     "svg": "Icons/SVG/boosts/potion_speed.svg",
+     "suggested_use": "Boosts & Potions icon."
+    },
+    {
+     "file": "Icons/PNG-256/combat/heart_full.png",
+     "category": "Combat & Gear",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/combat/heart_full.png",
+     "svg": "Icons/SVG/combat/heart_full.svg",
+     "suggested_use": "Combat & Gear icon."
+    },
+    {
+     "file": "Icons/PNG-256/combat/sword_steel.png",
+     "category": "Combat & Gear",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/combat/sword_steel.png",
+     "svg": "Icons/SVG/combat/sword_steel.svg",
+     "suggested_use": "Combat & Gear icon."
+    },
+    {
+     "file": "Icons/PNG-256/currency/coin_gold.png",
+     "category": "Currency & Gems",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/currency/coin_gold.png",
+     "svg": "Icons/SVG/currency/coin_gold.svg",
+     "suggested_use": "Currency & Gems icon."
+    },
+    {
+     "file": "Icons/PNG-256/currency/gem_cut_blue.png",
+     "category": "Currency & Gems",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/currency/gem_cut_blue.png",
+     "svg": "Icons/SVG/currency/gem_cut_blue.svg",
+     "suggested_use": "Currency & Gems icon."
+    },
+    {
+     "file": "Icons/PNG-256/currency/piggy_bank.png",
+     "category": "Currency & Gems",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/currency/piggy_bank.png",
+     "svg": "Icons/SVG/currency/piggy_bank.svg",
+     "suggested_use": "Currency & Gems icon."
+    },
+    {
+     "file": "Icons/PNG-256/passes/double_coins.png",
+     "category": "Game Passes",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/passes/double_coins.png",
+     "svg": "Icons/SVG/passes/double_coins.svg",
+     "suggested_use": "Game Passes icon."
+    },
+    {
+     "file": "Icons/PNG-256/passes/vip_rosette.png",
+     "category": "Game Passes",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/passes/vip_rosette.png",
+     "svg": "Icons/SVG/passes/vip_rosette.svg",
+     "suggested_use": "Game Passes icon."
+    },
+    {
+     "file": "Icons/PNG-256/pets/pet_bunny.png",
+     "category": "Pets",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/pets/pet_bunny.png",
+     "svg": "Icons/SVG/pets/pet_bunny.svg",
+     "suggested_use": "Pets icon."
+    },
+    {
+     "file": "Icons/PNG-256/pets/pet_cat.png",
+     "category": "Pets",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/pets/pet_cat.png",
+     "svg": "Icons/SVG/pets/pet_cat.svg",
+     "suggested_use": "Pets icon."
+    },
+    {
+     "file": "Icons/PNG-256/pets/pet_dog.png",
+     "category": "Pets",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/pets/pet_dog.png",
+     "svg": "Icons/SVG/pets/pet_dog.svg",
+     "suggested_use": "Pets icon."
+    },
+    {
+     "file": "Icons/PNG-256/rarity/crate_rare.png",
+     "category": "Rarity & Crates",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/rarity/crate_rare.png",
+     "svg": "Icons/SVG/rarity/crate_rare.svg",
+     "suggested_use": "Rarity & Crates icon."
+    },
+    {
+     "file": "Icons/PNG-256/rarity/rarity_epic.png",
+     "category": "Rarity & Crates",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/rarity/rarity_epic.png",
+     "svg": "Icons/SVG/rarity/rarity_epic.svg",
+     "suggested_use": "Rarity & Crates icon."
+    },
+    {
+     "file": "Icons/PNG-256/rarity/rarity_legendary.png",
+     "category": "Rarity & Crates",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/rarity/rarity_legendary.png",
+     "svg": "Icons/SVG/rarity/rarity_legendary.svg",
+     "suggested_use": "Rarity & Crates icon."
+    },
+    {
+     "file": "Icons/PNG-256/settings/settings_gear.png",
+     "category": "Settings & UI",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/settings/settings_gear.png",
+     "svg": "Icons/SVG/settings/settings_gear.svg",
+     "suggested_use": "Settings & UI icon."
+    },
+    {
+     "file": "Icons/PNG-256/settings/volume_on.png",
+     "category": "Settings & UI",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/settings/volume_on.png",
+     "svg": "Icons/SVG/settings/volume_on.svg",
+     "suggested_use": "Settings & UI icon."
+    },
+    {
+     "file": "Icons/PNG-256/shop/sale_percent.png",
+     "category": "Shop & Offers",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/shop/sale_percent.png",
+     "svg": "Icons/SVG/shop/sale_percent.svg",
+     "suggested_use": "Shop & Offers icon."
+    },
+    {
+     "file": "Icons/PNG-256/shop/store_stall.png",
+     "category": "Shop & Offers",
+     "width": 256,
+     "height": 256,
+     "nine_slice": false,
+     "roblox": {
+      "ScaleType": "Enum.ScaleType.Fit",
+      "note": "icons are square; keep aspect ratio"
+     },
+     "file_512": "Icons/PNG-512/shop/store_stall.png",
+     "svg": "Icons/SVG/shop/store_stall.svg",
+     "suggested_use": "Shop & Offers icon."
+    }
+   ]
+  }
+ ]
+}
